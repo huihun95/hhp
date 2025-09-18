@@ -1,0 +1,29 @@
+{
+  "buildCommand": "npm run build:deployment",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/flutter/(.*)",
+      "destination": "/flutter/$1"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/flutter/(.*)",
+      "headers": [
+        {
+          "key": "Cross-Origin-Embedder-Policy",
+          "value": "require-corp"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        }
+      ]
+    }
+  ]
+}

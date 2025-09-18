@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir)",
+      "Bash(dir flutter_app)",
+      "Bash(dir mobile_flutter_app)",
+      "Bash(dir:*)",
+      "Bash(del build-flutter.bat)",
+      "WebSearch",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
